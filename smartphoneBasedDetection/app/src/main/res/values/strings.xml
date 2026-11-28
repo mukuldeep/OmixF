@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">OC screening</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="share_msg"> Here is my Oral Screening </string>
+    <string name="download"> Download </string>
+    <string name="select_photo">select Photo</string>
+    <string name="multiple_faces_detected_n_select_to_match_with">Multiple faces detected! \n select to match with</string>
+
+    <string name="no_face_found"> No Face found! </string>
+    <string name="multiple_faces_found"> Multiple Faces found! </string>
+    <string name="face_not_matched_well_enough"> Face not matched well enough! Please try again with another photo. </string>
+
+    <string name="matched"> matched </string>
+    <string name="no_internet_available">No internet available</string>
+    <string name="top_up_your_coins">Top up your coins to run the Celebrity Face Match and see which star you look like!</string>
+    <string name="watch_ad">WATCH AD</string>
+    <string name="buy_now">BUY NOW</string>
+    <string name="rotate_to_correct_orientation">Rotate to correct orientation</string>
+
+
+</resources>

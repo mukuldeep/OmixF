@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/faceCard"
+    android:layout_width="86dp"
+    android:layout_height="86dp"
+    android:visibility="visible"
+    android:layout_margin="8dp"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="48dp">
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:outlineAmbientShadowColor="@color/black_tr_a0"
+        android:outlineSpotShadowColor="@color/black_tr_a0"
+        android:layout_margin="2dp"
+        app:cardCornerRadius="48dp">
+
+
+         <ImageView
+            android:id="@+id/facePhoto"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_launcher_background"/>
+
+    </androidx.cardview.widget.CardView>
+</androidx.cardview.widget.CardView>

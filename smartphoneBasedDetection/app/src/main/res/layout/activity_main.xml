@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <RelativeLayout
+        android:id="@+id/celebTopAppInfo"
+        android:layout_width="match_parent"
+        android:background="@color/dynamic_fff_000"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/celebTopAppLogo"
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="18dp"
+            android:background="@color/dynamic_fff_000"
+            android:contentDescription="celeb face matching logo"
+            android:src="@mipmap/ic_launcher"/>
+
+        <TextView
+            android:id="@+id/celebTopAppName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="@color/dynamic_000_fff"
+            android:layout_centerVertical="true"
+            android:layout_marginVertical="9dp"
+            android:layout_marginEnd="20sp"
+            android:layout_marginStart="5sp"
+            android:layout_toRightOf="@+id/celebTopAppLogo"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:orientation="horizontal">
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/nav_top_coin_btn"
+                android:layout_width="wrap_content"
+                android:layout_height="32dp"
+                app:cardBackgroundColor="@color/dynamic_fff_000"
+                android:outlineAmbientShadowColor="@color/white"
+                android:outlineSpotShadowColor="@color/white"
+                app:cardCornerRadius="5dp"
+                android:layout_marginHorizontal="2dp"
+                android:layout_marginVertical="5dp"
+                android:visibility="visible"
+                android:clickable="true">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/dynamic_bbb_444"
+                app:cardCornerRadius="16dp"
+                android:layout_margin="2dp"
+                android:visibility="gone"
+                android:layout_gravity="center">
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginHorizontal="8dp"
+                    android:layout_marginVertical="3dp">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:contentDescription="coins"
+                        android:src="@drawable/coin"/>
+                    <TextView
+                        android:id="@+id/navTextCoins"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textStyle="bold"
+                        android:layout_marginHorizontal="2dp"
+                        android:text="coins"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            </androidx.cardview.widget.CardView>
+
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/nav_top_celeb_btn"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                app:cardBackgroundColor="@color/white"
+                android:outlineAmbientShadowColor="@color/white"
+                android:outlineSpotShadowColor="@color/white"
+                app:cardCornerRadius="5dp"
+                android:layout_marginHorizontal="2dp"
+                android:layout_marginVertical="5dp"
+                android:visibility="gone"
+                android:clickable="true">
+
+                <ImageView
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="chart"
+                    android:src="@drawable/girl"/>
+
+            </androidx.cardview.widget.CardView>
+
+
+        </LinearLayout>
+    </RelativeLayout>
+
+    <FrameLayout
+        android:id="@+id/unifiedFragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/celebTopAppInfo"/>
+
+    <RelativeLayout
+        android:id="@+id/overlay_msg_holder"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/celebTopAppInfo">
+        <androidx.cardview.widget.CardView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            android:layout_centerInParent="true">
+            <TextView
+                android:id="@+id/overlay_msg_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:layout_margin="24dp"/>
+        </androidx.cardview.widget.CardView>
+    </RelativeLayout>
+
+
+
+</RelativeLayout>
