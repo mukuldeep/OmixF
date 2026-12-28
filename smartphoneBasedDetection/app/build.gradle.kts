@@ -34,6 +34,7 @@ android {
 }
 
 dependencies {
+    implementation(libs.activity.ktx)
     implementation(libs.appcompat)
     implementation(libs.material)
     implementation(libs.activity)
@@ -49,4 +50,10 @@ dependencies {
     //implementation("com.google.ai.edge.litert:litert-support")
     //implementation("org.tensorflow:tensorflow-lite:2.14.0")
     //implementation("org.tensorflow:tensorflow-lite-support:0.4.4")
+
+    implementation("androidx.camera:camera-core:1.4.1")
+    implementation("androidx.camera:camera-camera2:1.4.1")
+    implementation("androidx.camera:camera-lifecycle:1.4.1")
+    implementation("androidx.camera:camera-view:1.4.1")
+    implementation("com.google.mlkit:face-mesh-detection:16.0.0-beta1")
 }

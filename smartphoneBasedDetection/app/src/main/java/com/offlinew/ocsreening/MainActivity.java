@@ -27,6 +27,7 @@ import com.offlinew.ocsreening.compOCScreening.OCScreenFragment;
 import com.offlinew.ocsreening.db.DBinitializer;
 import com.offlinew.ocsreening.face.FaceDatabase;
 import com.offlinew.ocsreening.file.InternalFileHandler;
+import com.offlinew.ocsreening.liveMatch.LiveCamMeshActivity;
 import com.offlinew.ocsreening.utils.FileDownloader;
 import com.offlinew.ocsreening.utils.InternetUtil;
 import com.offlinew.ocsreening.utils.RandomNumberUtil;
@@ -47,7 +48,7 @@ public class MainActivity extends AppCompatActivity {
     Context context;
     FrameLayout uAFragmentContainer;
     Fragment selectedFragment = null, celebMatchFragment = null;
-    CardView celebNavBtn;
+    CardView celebNavBtn, liveScanNavBtn;
 
 
     FaceDatabase database;
@@ -97,6 +98,7 @@ public class MainActivity extends AppCompatActivity {
         uAFragmentContainer = findViewById(R.id.unifiedFragmentContainer);
 
         celebNavBtn = findViewById(R.id.nav_top_celeb_btn);
+        liveScanNavBtn = findViewById(R.id.nav_live_scan_btn);
 
         overlayMsgHolder = findViewById(R.id.overlay_msg_holder);
         overlayMsgText = findViewById(R.id.overlay_msg_text);
@@ -118,6 +120,16 @@ public class MainActivity extends AppCompatActivity {
             public void onClick(View view) {
                 //show_fragment(CelebMatchFragment.fragmentId);
                 Intent intent = new Intent(MainActivity.this, AdminActivity.class);
+                //intent.putExtra("USER_KEY", "Hello from MainActivity!");
+                startActivity(intent);
+            }
+        });
+
+        liveScanNavBtn.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                //show_fragment(CelebMatchFragment.fragmentId);
+                Intent intent = new Intent(MainActivity.this, LiveCamMeshActivity.class);
                 //intent.putExtra("USER_KEY", "Hello from MainActivity!");
                 startActivity(intent);
             }
